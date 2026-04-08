@@ -1,0 +1,20 @@
+{
+  "name": "project",
+  "version": "1.0.0",
+  "description": "",
+  "main": "server.js",
+  "scripts": {
+    "start": "set NODE_OPTIONS=&& node server.js",
+    "dev": "set NODE_OPTIONS=&& node server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "buffer-from": "^1.1.2",
+    "express": "^4.21.2",
+    "multer": "^2.1.1",
+    "nodemailer": "^6.9.15",
+    "sqlite3": "^5.1.7"
+  }
+}

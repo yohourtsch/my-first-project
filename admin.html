@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>后台管理 - 产品管理</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-body">
+  <div class="admin-shell">
+    <aside class="admin-sidebar">
+      <h1>产品后台</h1>
+      <p>WooCommerce 风格产品管理</p>
+      <nav>
+        <a href="#productFormPanel">新增 / 编辑产品</a>
+        <a href="#productListPanel">产品列表</a>
+        <a href="#passwordPanel">修改密码</a>
+      </nav>
+      <div class="admin-links">
+        <a href="index.html" target="_blank" rel="noreferrer">打开首页（英文）</a>
+        <a href="products.html" target="_blank" rel="noreferrer">打开产品页（英文）</a>
+        <a href="contact.html" target="_blank" rel="noreferrer">打开联系页（英文）</a>
+      </div>
+    </aside>
+
+    <main class="admin-content">
+      <header class="admin-topbar">
+        <div>
+          <h2>控制台</h2>
+          <p id="welcomeText">正在加载账号信息...</p>
+        </div>
+        <button id="logoutBtn" class="secondary-btn">退出登录</button>
+      </header>
+
+      <p id="adminNotice" class="notice" aria-live="polite"></p>
+
+      <section class="panel" id="productFormPanel">
+        <div class="panel-head">
+          <h3 id="productFormTitle">新增产品</h3>
+          <button id="cancelEditBtn" type="button" class="secondary-btn hidden">取消编辑</button>
+        </div>
+
+        <form id="productForm" class="product-form" enctype="multipart/form-data">
+          <input id="productId" type="hidden" name="productId">
+
+          <div class="form-grid">
+            <label>
+              产品名称 *
+              <input type="text" name="name" required>
+            </label>
+            <label>
+              SKU
+              <input type="text" name="sku" placeholder="LL-001">
+            </label>
+            <label>
+              分类
+              <input type="text" name="category" placeholder="Zinc Alloy Die Casting（前台英文）">
+            </label>
+            <label>
+              币种
+              <select name="currency">
+                <option value="USD">USD</option>
+                <option value="EUR">EUR</option>
+                <option value="CNY">CNY</option>
+              </select>
+            </label>
+            <label>
+              常规价格 *
+              <input type="number" name="regularPrice" min="0" step="0.0001" required>
+            </label>
+            <label>
+              促销价格
+              <input type="number" name="salePrice" min="0" step="0.0001">
+            </label>
+            <label>
+              发布状态
+              <select name="status">
+                <option value="publish">发布</option>
+                <option value="draft">草稿</option>
+              </select>
+            </label>
+            <label>
+              库存状态
+              <select name="stockStatus">
+                <option value="instock">有库存</option>
+                <option value="outofstock">无库存</option>
+              </select>
+            </label>
+            <label>
+              库存数量
+              <input type="number" name="stockQuantity" min="0" step="1" placeholder="100">
+            </label>
+            <label>
+              主图
+              <input id="imageInput" type="file" name="image" accept=".jpg,.jpeg,.png,.webp,.gif">
+            </label>
+            <label>
+              详情图（可多选）
+              <input id="galleryInput" type="file" name="gallery" accept=".jpg,.jpeg,.png,.webp,.gif" multiple>
+            </label>
+          </div>
+
+          <div class="check-row">
+            <label class="checkbox">
+              <input type="checkbox" name="featured">
+              <span>推荐产品</span>
+            </label>
+            <label class="checkbox">
+              <input type="checkbox" name="hot">
+              <span>热门产品</span>
+            </label>
+          </div>
+
+          <label>
+            简短描述（前台卡片摘要，建议英文）
+            <textarea name="shortDescription" rows="3" placeholder="Shown in product card summary"></textarea>
+          </label>
+
+          <label>
+            详细描述（前台展示内容，建议英文）
+            <textarea name="description" rows="6" placeholder="Detailed product description"></textarea>
+          </label>
+
+          <button type="submit" id="saveProductBtn">保存产品</button>
+        </form>
+      </section>
+
+      <section class="panel" id="productListPanel">
+        <div class="panel-head">
+          <h3>产品列表</h3>
+          <div class="inline-tools">
+            <input id="searchInput" type="search" placeholder="按名称 / 分类搜索">
+            <button type="button" id="refreshBtn" class="secondary-btn">刷新</button>
+          </div>
+        </div>
+
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>图片</th>
+                <th>名称</th>
+                <th>价格</th>
+                <th>分类</th>
+                <th>状态</th>
+                <th>更新时间</th>
+                <th>操作</th>
+              </tr>
+            </thead>
+            <tbody id="productRows"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="panel" id="passwordPanel">
+        <h3>修改后台密码</h3>
+        <form id="passwordForm" class="password-form">
+          <label>
+            当前密码
+            <input type="password" name="currentPassword" required>
+          </label>
+          <label>
+            新密码（至少 8 位）
+            <input type="password" name="newPassword" minlength="8" required>
+          </label>
+          <button type="submit">更新密码</button>
+        </form>
+      </section>
+    </main>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>后台登录 - 产品管理</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body class="admin-login-body">
+  <main class="login-wrap">
+    <section class="login-card">
+      <h1>产品后台</h1>
+      <p>登录后可管理产品、价格与图片。</p>
+      <form id="loginForm" autocomplete="off">
+        <label for="username">账号</label>
+        <input id="username" name="username" type="text" placeholder="admin" required>
+
+        <label for="password">密码</label>
+        <input id="password" name="password" type="password" placeholder="********" required>
+
+        <button type="submit">登录</button>
+      </form>
+      <p class="hint">首次默认账号：<code>admin / ChangeMe123!</code></p>
+      <p id="loginError" class="error-text" aria-live="polite"></p>
+    </section>
+  </main>
+
+  <script src="admin-login.js"></script>
+</body>
+</html>

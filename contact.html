@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Cixi Linglong Metal Products Co., Ltd.</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-label">For Buyer</span>
+        <a href="#">Product Directory</a>
+        <a href="#">Supplier Discovery</a>
+        <a href="#">Post Sourcing Request</a>
+      </div>
+      <div class="topbar-right">
+        <a href="#">Sign In</a>
+        <a href="#">Join Free</a>
+        <a href="#">Inquiry Basket</a>
+        <a href="#">English</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="search-strip">
+    <div class="container search-inner">
+      <div class="brand">
+        <p class="brand-main">Made-in-China.com</p>
+        <p class="brand-sub">Connecting Buyers with Chinese Suppliers</p>
+      </div>
+      <form class="site-search" action="products.html" method="get" data-site-search="true">
+        <select aria-label="Search Scope" name="scope">
+          <option value="local">In This Site</option>
+          <option value="global">On Made-in-China.com</option>
+        </select>
+        <input type="text" name="search" placeholder="Please enter in English." aria-label="Search">
+        <button type="submit">Search</button>
+      </form>
+      <a class="btn btn-outline" href="#">Post Sourcing Request</a>
+    </div>
+  </section>
+
+  <section class="company-head">
+    <div class="container company-head-inner">
+      <div class="company-meta">
+        <p class="crumbs">Home / Contact / Cixi Linglong Metal Products Co., Ltd.</p>
+        <h1>Cixi Linglong Metal Products Co., Ltd.</h1>
+        <p class="location">Zhejiang, China</p>
+        <div class="meta-lines">
+          <p><span>Business Type:</span> Manufacturer/Factory &amp; Trading Company</p>
+          <p><span>Main Products:</span> Zinc Alloy, Die Casting, Zinc Alloy Die Casting, Zinc Casting, Valve Stem, Valve, Aluminum Alloy Die Casting</p>
+          <p><span>R&amp;D Capacity:</span> ODM</p>
+          <p><span>Year of Establishment:</span> 2012-09-26</p>
+        </div>
+        <div class="badges">
+          <span class="badge badge-blue">Audited Supplier</span>
+          <span class="badge badge-green">Fast Delivery</span>
+          <span class="badge badge-gold">Diamond Member</span>
+        </div>
+      </div>
+      <aside class="contact-box">
+        <img class="contact-avatar" src="assets/team/hongzhe.jpg" alt="Mr. hongzhe">
+        <p class="contact-title">Supplier Contact</p>
+        <p class="contact-name">Mr. hongzhe</p>
+        <p class="contact-role">Sales Manager</p>
+        <a class="contact-email" href="mailto:yehongzhe618@gmail.com">yehongzhe618@gmail.com</a>
+        <a class="btn btn-primary" href="#contactForm">Send Inquiry</a>
+        <a class="btn btn-light" href="#contactInfo">Contact Details</a>
+      </aside>
+    </div>
+  </section>
+
+  <nav class="main-nav">
+    <div class="container main-nav-inner">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">Menu</button>
+      <ul id="navList">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="#">Solutions</a></li>
+        <li><a class="is-current" href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container page-main">
+    <section class="block page-title-box">
+      <h2>Contact Us</h2>
+      <p>Leave your inquiry and our sales team will reply within 24 hours.</p>
+    </section>
+
+    <section class="contact-page-grid">
+      <div class="contact-column">
+        <article class="block contact-info-panel" id="contactInfo">
+          <h3>Supplier Information</h3>
+          <ul class="contact-info-list">
+            <li><span>Company:</span><strong>Cixi Linglong Metal Products Co., Ltd.</strong></li>
+            <li><span>Contact Person:</span><strong>Mr. hongzhe</strong></li>
+            <li><span>Department:</span><strong>Sales Department</strong></li>
+            <li><span>Email:</span><strong>yehongzhe618@gmail.com</strong></li>
+            <li><span>Address:</span><strong>Guanhaiwei Town, Cixi, Ningbo, Zhejiang, China</strong></li>
+            <li><span>Zip Code:</span><strong>315315</strong></li>
+            <li><span>Business Hours:</span><strong>Monday - Saturday, 08:30 - 18:00 (GMT+8)</strong></li>
+          </ul>
+          <div class="contact-actions">
+            <a class="btn btn-primary" href="#contactForm">Send Message</a>
+            <a class="btn btn-outline" href="products.html">View Products</a>
+          </div>
+        </article>
+
+        <article class="block">
+          <h3>Factory Location</h3>
+          <div class="map-placeholder" role="img" aria-label="Map placeholder for factory location">
+            <span>Ningbo, Zhejiang, China</span>
+            <small>Map Preview Placeholder</small>
+          </div>
+        </article>
+      </div>
+
+      <div class="contact-column">
+        <article class="block" id="contactForm">
+          <h3>Send Your Inquiry</h3>
+          <form class="inquiry-form js-contact-form" action="/api/contact" method="post">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="6" placeholder="Please enter your inquiry details in English."></textarea>
+
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="your@email.com">
+
+            <label for="name">Name</label>
+            <input id="name" name="name" type="text" placeholder="Your name">
+
+            <label for="company">Company Name</label>
+            <input id="company" name="company" type="text" placeholder="Your company">
+
+            <label for="phone">Phone / WhatsApp</label>
+            <input id="phone" name="phone" type="text" placeholder="+1 000 000 0000">
+
+            <button type="submit" class="btn btn-primary">Send Inquiry</button>
+            <p class="form-feedback" data-feedback></p>
+          </form>
+        </article>
+
+        <article class="block">
+          <h3>FAQ</h3>
+          <ul class="faq-list">
+            <li>
+              <strong>Can you produce according to our drawings?</strong>
+              <p>Yes. We support OEM and ODM with drawing-based customization.</p>
+            </li>
+            <li>
+              <strong>How long is the sample lead time?</strong>
+              <p>Usually 7-12 working days depending on product complexity.</p>
+            </li>
+            <li>
+              <strong>What is your normal mass-production lead time?</strong>
+              <p>Normally 15-25 working days after sample confirmation.</p>
+            </li>
+          </ul>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Main Products</h4>
+        <ul>
+          <li>Zinc Alloy Die Casting</li>
+          <li>Aluminum Alloy Die Casting</li>
+          <li>Valve Stem Components</li>
+          <li>Custom Industrial Parts</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Address: Cixi City, Ningbo, Zhejiang, China</li>
+          <li>Email: yehongzhe618@gmail.com</li>
+          <li>Service Time: Mon-Sat 08:30-18:00</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">Copyright &copy; <span id="year"></span> Cixi Linglong Metal Products Co., Ltd. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

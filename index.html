@@ -1,0 +1,329 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cixi Linglong Metal Products Co., Ltd. - Supplier Showroom</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <div class="topbar-left">
+        <span class="topbar-label">For Buyer</span>
+        <a href="#">Product Directory</a>
+        <a href="#">Supplier Discovery</a>
+        <a href="#">Post Sourcing Request</a>
+      </div>
+      <div class="topbar-right">
+        <a href="#">Sign In</a>
+        <a href="#">Join Free</a>
+        <a href="#">Inquiry Basket</a>
+        <a href="#">English</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="search-strip">
+    <div class="container search-inner">
+      <div class="brand">
+        <p class="brand-main">Made-in-China.com</p>
+        <p class="brand-sub">Connecting Buyers with Chinese Suppliers</p>
+      </div>
+      <form class="site-search" action="products.html" method="get" data-site-search="true">
+        <select aria-label="Search Scope" name="scope">
+          <option value="local">In This Site</option>
+          <option value="global">On Made-in-China.com</option>
+        </select>
+        <input type="text" name="search" placeholder="Please enter in English." aria-label="Search">
+        <button type="submit">Search</button>
+      </form>
+      <a class="btn btn-outline" href="#">Post Sourcing Request</a>
+    </div>
+  </section>
+
+  <section class="company-head">
+    <div class="container company-head-inner">
+      <div class="company-meta">
+        <p class="crumbs">Home / Supplier / Cixi Linglong Metal Products Co., Ltd.</p>
+        <h1>Cixi Linglong Metal Products Co., Ltd.</h1>
+        <p class="location">Zhejiang, China</p>
+        <div class="meta-lines">
+          <p><span>Business Type:</span> Manufacturer/Factory &amp; Trading Company</p>
+          <p><span>Main Products:</span> Zinc Alloy, Die Casting, Zinc Alloy Die Casting, Zinc Casting, Valve Stem, Valve, Aluminum Alloy Die Casting</p>
+          <p><span>R&amp;D Capacity:</span> ODM</p>
+          <p><span>Year of Establishment:</span> 2012-09-26</p>
+        </div>
+        <div class="badges">
+          <span class="badge badge-blue">Audited Supplier</span>
+          <span class="badge badge-green">Fast Delivery</span>
+          <span class="badge badge-gold">Diamond Member</span>
+        </div>
+      </div>
+      <aside class="contact-box">
+        <img class="contact-avatar" src="assets/team/hongzhe.jpg" alt="Mr. hongzhe">
+        <p class="contact-title">Supplier Contact</p>
+        <p class="contact-name">Mr. hongzhe</p>
+        <p class="contact-role">Sales Manager</p>
+        <a class="contact-email" href="mailto:yehongzhe618@gmail.com">yehongzhe618@gmail.com</a>
+        <a class="btn btn-primary" href="contact.html">Send Inquiry</a>
+        <a class="btn btn-light" href="contact.html">Chat Now</a>
+      </aside>
+    </div>
+  </section>
+
+  <nav class="main-nav">
+    <div class="container main-nav-inner">
+      <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">Menu</button>
+      <ul id="navList">
+        <li><a class="is-current" href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="index.html#about">About Us</a></li>
+        <li><a href="#">Solutions</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main class="container page-main">
+    <section class="hero-grid">
+      <div class="hero-slider" id="heroSlider">
+        <article class="slide has-photo active">
+          <img class="slide-photo-image" src="assets/hero/hero-1.png" alt="Shop floor photo">
+        </article>
+        <article class="slide has-photo">
+          <img class="slide-photo-image" src="assets/hero/hero-2.png" alt="One-stop die-casting solutions">
+        </article>
+        <article class="slide has-photo">
+          <img class="slide-photo-image" src="assets/hero/hero-3.png" alt="Factory invitation banner">
+        </article>
+        <article class="slide has-photo">
+          <img class="slide-photo-image" src="assets/hero/hero-4.png" alt="Main products banner">
+        </article>
+        <div class="slider-dots" id="sliderDots">
+          <button class="active" data-index="0" aria-label="Slide 1"></button>
+          <button data-index="1" aria-label="Slide 2"></button>
+          <button data-index="2" aria-label="Slide 3"></button>
+          <button data-index="3" aria-label="Slide 4"></button>
+        </div>
+      </div>
+      <aside class="hero-side">
+        <h3>Company Snapshot</h3>
+        <ul class="snapshot">
+          <li><span>Business Type</span><strong>Manufacturer/Factory &amp; Trading</strong></li>
+          <li><span>Main Markets</span><strong>Europe, America, Southeast Asia</strong></li>
+          <li><span>OEM/ODM</span><strong>Available</strong></li>
+          <li><span>Lead Time</span><strong>15-25 Working Days</strong></li>
+        </ul>
+        <h4>Main Categories</h4>
+        <ul class="categories">
+          <li>Zinc Alloy Die Casting</li>
+          <li>Aluminum Alloy Die Casting</li>
+          <li>Valve Stem Components</li>
+          <li>Custom Precision Parts</li>
+        </ul>
+      </aside>
+    </section>
+
+    <section class="block" id="products">
+      <div class="block-head">
+        <h2>Main Products</h2>
+        <div class="tabs" id="productTabs">
+          <button class="active" data-tab="all">All</button>
+          <button data-tab="featured">Featured</button>
+          <button data-tab="main">Main</button>
+          <button data-tab="hot">Hot</button>
+        </div>
+      </div>
+      <div class="products-grid" id="productsGrid" data-source="api" data-page-size="8">
+        <article class="product-card" data-group="featured main">
+          <div class="thumb thumb-1"><span>Product Image</span></div>
+          <h3>Customized High Strength Zinc Die Casting Anlong-Zinc Alloy 1</h3>
+          <p class="price">US$0.3-0.5 / Piece</p>
+          <p class="moq">MOQ: 10 Pieces</p>
+          <a href="product.html" class="card-link">View Details</a>
+        </article>
+        <article class="product-card" data-group="featured main">
+          <div class="thumb thumb-2"><span>Product Image</span></div>
+          <h3>Customized High Strength Zinc Alloy Die Casting New Era - Water Outlet Long Cap</h3>
+          <p class="price">US$0.3-0.5 / Piece</p>
+          <p class="moq">MOQ: 10 Pieces</p>
+          <a href="product.html" class="card-link">View Details</a>
+        </article>
+        <article class="product-card" data-group="featured hot">
+          <div class="thumb thumb-3"><span>Product Image</span></div>
+          <h3>Customized High Strength Zice Alloy Dooya Outer End Cover 45-1-43ba-14c</h3>
+          <p class="price">US$0.3-0.5 / Piece</p>
+          <p class="moq">MOQ: 10 Pieces</p>
+          <a href="product.html" class="card-link">View Details</a>
+        </article>
+        <article class="product-card" data-group="main">
+          <div class="thumb thumb-4"><span>Product Image</span></div>
+          <h3>High Quality Stabilization Aluminum Alloy Die Casting for CNC Machine Tool</h3>
+          <p class="price">US$3.5 / Piece</p>
+          <p class="moq">MOQ: 10 Pieces</p>
+          <a href="product.html" class="card-link">View Details</a>
+        </article>
+        <article class="product-card" data-group="main">
+          <div class="thumb thumb-5"><span>Product Image</span></div>
+          <h3>Custom Processing for Zinc Alloy and Aluminum Alloy Metal Materials</h3>
+          <p class="price">US$0.3-0.5 / Piece</p>
+          <p class="moq">MOQ: 10 Pieces</p>
+          <a href="product.html" class="card-link">View Details</a>
+        </article>
+        <article class="product-card" data-group="hot">
+          <div class="thumb thumb-6"><span>Product Image</span></div>
+          <h3>High-Precision Zinc Die Casting Solutions with Custom Mold Design</h3>
+          <p class="price">US$0.5-0.6 / Piece</p>
+          <p class="moq">MOQ: 10 Pieces</p>
+          <a href="product.html" class="card-link">View Details</a>
+        </article>
+        <article class="product-card" data-group="hot">
+          <div class="thumb thumb-7"><span>Product Image</span></div>
+          <h3>Standard Valve Stems Include TR412, TR413, TR414, TR525 and More</h3>
+          <p class="price">US$0.043-0.056 / Piece</p>
+          <p class="moq">MOQ: 10,000 Pieces</p>
+          <a href="product.html" class="card-link">View Details</a>
+        </article>
+        <article class="product-card" data-group="hot">
+          <div class="thumb thumb-8"><span>Product Image</span></div>
+          <h3>Hot-Selling Durable Valve Stem for Light-Duty Truck</h3>
+          <p class="price">US$0.043-0.056 / Piece</p>
+          <p class="moq">MOQ: 10,000 Pieces</p>
+          <a href="product.html" class="card-link">View Details</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="block two-col" id="about">
+      <div>
+        <h2>Company Profile</h2>
+        <p>
+          Cixi Linglong Metal Products Co., Ltd. is a manufacturing supplier focused on zinc alloy and aluminum alloy die casting solutions.
+          We provide mold development, casting, machining and finishing support for industrial hardware and automotive accessory projects.
+        </p>
+        <p>
+          The company emphasizes stable quality control, customization service and cost-effective delivery for long-term global buyers.
+          We support sample verification and flexible production according to technical drawings.
+        </p>
+        <a class="btn btn-outline" href="contact.html">Request Free Quote</a>
+      </div>
+      <aside class="profile-table-wrap">
+        <h3>Basic Information</h3>
+        <table class="profile-table">
+          <tr><th>Business Type</th><td>Manufacturer/Factory &amp; Trading Company</td></tr>
+          <tr><th>Main Products</th><td>Zinc Alloy, Die Casting, Valve Stem, Aluminum Alloy Die Casting</td></tr>
+          <tr><th>R&amp;D Capacity</th><td>ODM</td></tr>
+          <tr><th>Year of Establishment</th><td>2012-09-26</td></tr>
+          <tr><th>Management System</th><td>Factory Internal QC Process</td></tr>
+          <tr><th>Export Markets</th><td>Europe, America, Asia</td></tr>
+        </table>
+      </aside>
+    </section>
+
+    <section class="block split-panels">
+      <article class="panel">
+        <h3>Trade Capacity</h3>
+        <table class="info-table">
+          <tr><th>International Terms</th><td>FOB, EXW, CIF, DDP</td></tr>
+          <tr><th>Payment Terms</th><td>T/T, L/C, PayPal (sample orders)</td></tr>
+          <tr><th>Average Lead Time</th><td>15-25 Working Days</td></tr>
+          <tr><th>Number of Foreign Trade Staff</th><td>5-10 People</td></tr>
+          <tr><th>Main Customer Regions</th><td>North America, Europe, Southeast Asia</td></tr>
+        </table>
+      </article>
+      <article class="panel">
+        <h3>Production Capacity</h3>
+        <table class="info-table">
+          <tr><th>Factory Area</th><td>3,000+ square meters</td></tr>
+          <tr><th>Production Lines</th><td>Zinc Casting, Aluminum Casting, Surface Finishing</td></tr>
+          <tr><th>QC Team</th><td>Incoming, In-Process, Final Inspection</td></tr>
+          <tr><th>OEM/ODM Service</th><td>Available</td></tr>
+          <tr><th>Nearest Port</th><td>Ningbo Port, Shanghai Port</td></tr>
+        </table>
+      </article>
+    </section>
+
+    <section class="block certificates-block" id="certificates" data-pdf="assets/certs/certificate-report.pdf">
+      <div class="block-head">
+        <h2>Certificates</h2>
+        <div class="cert-toolbar">
+          <p class="cert-note">Source file: <a href="assets/certs/certificate-report.pdf" target="_blank" rel="noopener">Certification Report (PDF)</a></p>
+          <div class="cert-nav-wrap" aria-label="Certificate navigation">
+            <button type="button" class="cert-nav-btn" data-cert-nav="prev" aria-label="Previous certificates">‹</button>
+            <button type="button" class="cert-nav-btn" data-cert-nav="next" aria-label="Next certificates">›</button>
+          </div>
+        </div>
+      </div>
+      <div class="cert-scroll" data-cert-scroll>
+        <article class="cert-item cert-empty">Loading certificate pages...</article>
+      </div>
+      <p class="cert-summary" id="certSummary">Preparing certificate preview...</p>
+    </section>
+
+    <section class="block contact-wrap" id="contact">
+      <div class="contact-card">
+        <h2>Contact Supplier</h2>
+        <p class="contact-company">Cixi Linglong Metal Products Co., Ltd.</p>
+        <p>Zhejiang, China</p>
+        <ul>
+          <li>Business Type: Manufacturer/Factory &amp; Trading Company</li>
+          <li>Main Products: Zinc Alloy, Die Casting, Valve Stem</li>
+          <li>Support: OEM / ODM / Sample Service</li>
+          <li>Contact Person: Mr. hongzhe</li>
+          <li>Email: yehongzhe618@gmail.com</li>
+        </ul>
+      </div>
+      <form class="inquiry-form js-contact-form" action="/api/contact" method="post">
+        <label for="name">Name</label>
+        <input id="name" name="name" type="text" placeholder="Your name">
+
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Please enter your inquiry details in English."></textarea>
+        <label for="email">Email</label>
+        <input id="email" name="email" type="email" placeholder="your@email.com">
+        <label for="company">Company Name</label>
+        <input id="company" name="company" type="text" placeholder="Your company">
+        <label for="phone">Phone / WhatsApp</label>
+        <input id="phone" name="phone" type="text" placeholder="+1 000 000 0000">
+        <button type="submit" class="btn btn-primary">Send Inquiry</button>
+        <p class="form-feedback" data-feedback></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div>
+        <h4>Main Products</h4>
+        <ul>
+          <li>Zinc Alloy Die Casting</li>
+          <li>Aluminum Alloy Die Casting</li>
+          <li>Valve Stem Components</li>
+          <li>Custom Industrial Parts</li>
+        </ul>
+      </div>
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="index.html#about">About Us</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li>Address: Cixi City, Ningbo, Zhejiang, China</li>
+          <li>Email: yehongzhe618@gmail.com</li>
+          <li>Service Time: Mon-Sat 08:30-18:00</li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-copy">Copyright &copy; <span id="year"></span> Cixi Linglong Metal Products Co., Ltd. All Rights Reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
